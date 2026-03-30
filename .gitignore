@@ -1,0 +1,8 @@
+# Ignorer les fichiers de log
+*.log
+
+# Ignorer les fichiers système Mac
+.DS_Store
+
+# Ignorer le dossier node_modules (si tu utilises Node.js plus tard)
+node_modules/
